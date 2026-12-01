@@ -40,8 +40,8 @@ Create a `.env` file in the root directory (see `.env.example` for full document
 GOOGLE_PLACES_API_KEY=your_key_here
 SECRET_KEY=dev_secret
 DATABASE_URI=sqlite:///leadscan.db
-DEFAULT_LAT=38.8118   # Your search center latitude
-DEFAULT_LNG=-77.6372  # Your search center longitude
+DEFAULT_LAT=37.7749   # Your search center latitude
+DEFAULT_LNG=-122.4194  # Your search center longitude
 
 # Optional: Customize Omni-Search categories (comma-separated)
 OMNI_SEARCH_CATEGORIES=plumber,electrician,hvac,dentist
